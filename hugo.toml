@@ -1,0 +1,101 @@
+baseURL = "https://nextweb.pages.dev/"
+locale = "zh-CN"
+title = "J4s的个人网站"
+theme = "hugo-theme-stack"
+defaultContentLanguage = "zh"
+hasCJKLanguage = true
+
+[pagination]
+  pagerSize = 7
+
+[permalinks.page]
+  post = "/p/:slug/"
+  page = "/:slug/"
+
+[permalinks.term]
+  tags = "/tags/:slug/"
+  categories = "/categories/:slug/"
+
+[related]
+  includeNewer = true
+  threshold = 60
+  toLower = false
+  indices = [
+    { name = "tags", weight = 100 },
+    { name = "categories", weight = 200 },
+  ]
+
+[markup.goldmark.renderer]
+  unsafe = true
+[markup.goldmark.extensions.passthrough]
+  enable = true
+  [markup.goldmark.extensions.passthrough.delimiters]
+    block = [['\[', '\]'], ['$$', '$$']]
+    inline = [['\(', '\)']]
+[markup.tableOfContents]
+  startLevel = 2
+  endLevel = 4
+  ordered = true
+[markup.highlight]
+  noClasses = false
+  codeFences = true
+  guessSyntax = true
+  lineNoStart = 1
+  lineNos = true
+  lineNumbersInTable = true
+  tabWidth = 4
+
+[params]
+  mainSections = ["post"]
+  rssFullContent = true
+  favicon = "img/favicon.png"
+  SortBy = "default"
+
+  [params.sidebar]
+    emoji = ""
+    subtitle = "喜欢折腾些好玩的东西"
+    avatar = "img/avatar.png"
+
+  [params.footer]
+    since = 2020
+    customText = ""
+
+  [params.article]
+    headingAnchor = false
+    math = false
+    readingTime = true
+
+    [params.article.license]
+      enabled = true
+      default = "本站所有文章除特别声明外，均采用 CC BY-NC-SA 许可协议。"
+
+  [params.widgets]
+    homepage = [
+      { type = "search" },
+      { type = "archives", params = { limit = 5 } },
+      { type = "categories", params = { limit = 10 } },
+    ]
+    page = [{ type = "toc" }]
+
+  [params.colorScheme]
+    toggle = true
+    default = "auto"
+
+  [params.comments]
+    enabled = true
+    provider = "twikoo"
+
+  [params.comments.twikoo]
+    envId = "https://twikoo-talk-j4s.netlify.app/.netlify/functions/twikoo"
+
+[[menus.social]]
+  identifier = "github"
+  name = "GitHub"
+  url = "https://github.com/amaxyzdog"
+  params = { icon = "brand-github" }
+
+[[menus.social]]
+  identifier = "twitter"
+  name = "Twitter"
+  url = "https://github.com"
+  params = { icon = "brand-twitter" }
