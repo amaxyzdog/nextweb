@@ -1,0 +1,17 @@
+{
+  // Cloudflare Workers Static Assets 配置（部署的是 Hugo 生成的静态文件）
+  // 文档: https://developers.cloudflare.com/workers/static-assets/
+  "name": "nextweb",
+  "compatibility_date": "2026-12-26",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    // 必须先执行 hugo 构建出 public/，wrangler 再上传这个目录
+    "directory": "./public",
+    // Hugo 生成的是 /path/index.html 形式，自动尾斜杠最匹配
+    "html_handling": "auto-trailing-slash",
+    // Hugo 默认输出 public/404.html，正好用作 404 页面
+    "not_found_handling": "404-page"
+  }
+}
