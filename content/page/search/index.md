@@ -8,7 +8,7 @@ outputs:
     - json
 menu:
     main:
-        weight: 3
+        weight: 4
         params: 
             icon: search
 ---

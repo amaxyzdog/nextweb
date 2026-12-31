@@ -89,13 +89,37 @@ hasCJKLanguage = true
     envId = "https://twikoo-talk-j4s.netlify.app/.netlify/functions/twikoo"
 
 [[menus.social]]
+  identifier = "douyin"
+  name = "抖音"
+  url = "https://www.douyin.com/user/MS4wLjABAAAABDWaMze6oSVRdkv-3eq7K8B7iwh3ygR040JWsv9OJys"
+  weight = 1
+  params = { icon = "douyin" }
+
+[[menus.social]]
   identifier = "github"
   name = "GitHub"
   url = "https://github.com/amaxyzdog"
+  weight = 2
   params = { icon = "brand-github" }
 
 [[menus.social]]
-  identifier = "twitter"
-  name = "Twitter"
-  url = "https://github.com"
-  params = { icon = "brand-twitter" }
+  identifier = "mail"
+  name = "邮箱"
+  url = "mailto:3986751656@qq.com"
+  weight = 3
+  params = { icon = "mail" }
+
+# 侧边栏主导航（主页/文章/搜索在各自页面的 front matter 里）
+[[menus.main]]
+  identifier = "image-host"
+  name = "图床"
+  url = "https://img.j4s.dpdns.org/"
+  weight = 2
+  params = { icon = "image", newTab = true }
+
+[[menus.main]]
+  identifier = "sponsor"
+  name = "赞助"
+  url = "#" # 占位链接，定好后替换成真实地址
+  weight = 5
+  params = { icon = "heart" }

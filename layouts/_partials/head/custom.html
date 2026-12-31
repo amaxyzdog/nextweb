@@ -1,0 +1,4 @@
+{{- /* 站点自定义 head：补充 iOS/Android 主屏图标（favicon.png 仍由主题输出） */ -}}
+{{- with resources.Get "img/apple-touch-icon.png" -}}
+<link rel="apple-touch-icon" sizes="180x180" href="{{ .RelPermalink }}">
+{{- end -}}
